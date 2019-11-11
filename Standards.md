@@ -6,7 +6,7 @@
 <li><strong>RFC 3262</strong> <a href="http://tools.ietf.org/html/rfc3262">Reliability of Provisional Responses in the Session Initiation Protocol (SIP)</a> documents the use of the SIP final response reliability mechanism for provisional responses. <strong>Complete</strong>.</li>
 </ul>
 <ul>
-<li><strong>RFC 3263</strong> <a href="http://tools.ietf.org/html/rfc3263">Session Initiation Protocol (SIP): Locating SIP Servers</a> documents the mechanisms recommended to use DNS to locate SIP servers: utilises NAPTR, SRV and A records. The project seeks to fully implement the protocol described in this document. <strong>The implementation effort is estimated as 90% complete</strong>.</li>
+<li><strong>RFC 3263</strong> <a href="http://tools.ietf.org/html/rfc3263">Session Initiation Protocol (SIP): Locating SIP Servers</a> documents the mechanisms recommended to use DNS to locate SIP servers: utilises NAPTR, SRV and A records. The project seeks to fully implement the protocol described in this document. <strong>Complete</strong>.</li>
 </ul>
 <ul>
 <li><strong>RFC 3264</strong> <a href="http://tools.ietf.org/html/rfc3264">An Offer/Answer Model with the Session Description Protocol (SDP)</a> and <a href="http://tools.ietf.org/html/rfc4566">SDP: Session Description Protocol</a> (<strong>RFC 4566</strong>) documents the format of the payload a SIP INVITE typically uses to establish a session or call. Since this project does not handle media <strong>only a rudimentary understanding of SDP packets is required</strong>, the only operation regularly carried out on an SDP packet is to substitute private IP addresses. <strong>The implementation effort is estimated as 20% complete</strong>.</li>
