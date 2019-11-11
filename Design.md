@@ -1,1 +1,0 @@
-<img src="https://github.com/sipsorcery/sipsorcery/blob/master/Design/Modelling/SIPSorcery-AppServer-StateDiagram.png" />
